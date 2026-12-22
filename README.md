@@ -9,7 +9,6 @@
 | 블로그 이름, 한 줄 소개, 설명 | `_config.yml`의 `title`, `tagline`, `description` |
 | 글쓴이 이름, 이메일 | `_config.yml`의 `social` |
 | 프로필 사진 | `_config.yml`의 `avatar` (비어 있음) |
-| 소개 페이지 | `_tabs/about.md` |
 | 댓글(Disqus), 방문 분석(Google Analytics) | `_config.yml`의 `comments`, `analytics` |
 | 애드센스 | `_includes/metadata-hook.html`, `ads.txt` |
 
