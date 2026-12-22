@@ -49,4 +49,4 @@ bundle exec jekyll serve
 
 ## 배포
 
-`.github/workflows/pages-deploy.yml`에 자동 배포 설정이 들어 있습니다. GitHub 저장소의 Settings → Pages에서 Source를 **GitHub Actions**로 고르면, 이후 `master` 브랜치에 푸시할 때마다 배포됩니다. GitHub 무료 요금제에서는 저장소가 공개여야 합니다.
+`.github/workflows/pages-deploy.yml`에 자동 배포 설정이 들어 있습니다. GitHub 저장소의 Settings → Pages에서 Source를 **GitHub Actions**로 고르면, 이후 `main` 브랜치에 푸시할 때마다 배포됩니다. GitHub 무료 요금제에서는 저장소가 공개여야 합니다.
