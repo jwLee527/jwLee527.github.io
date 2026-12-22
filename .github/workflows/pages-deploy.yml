@@ -1,0 +1,83 @@
+name: "Build and Deploy"
+
+on:
+  push:
+    branches:
+      - master
+    paths-ignore:
+      - .gitignore
+      - README.md
+      - LICENSE
+
+  # Actions 탭에서 직접 실행할 수 있게 합니다.
+  workflow_dispatch:
+
+# 기본 권한은 비워 두고, 작업마다 필요한 권한만 줍니다.
+permissions: {}
+
+# 배포는 한 번에 하나만 실행하고, 진행 중인 배포는 중단하지 않습니다.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # 저장소 내려받기
+      pages: read # 사이트 주소 조회
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # 글의 "수정일"을 커밋 기록에서 계산합니다.
+          persist-credentials: false
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      # 사용자 사이트와 프로젝트 사이트 모두 동작하도록
+      # GitHub이 알려 준 실제 주소로 url과 baseurl을 덮어씁니다.
+      - name: Build site
+        env:
+          JEKYLL_ENV: production
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          printf 'url: "%s"\nbaseurl: "%s"\n' "$SITE_ORIGIN" "$BASE_PATH" > "$RUNNER_TEMP/pages.yml"
+          bundle exec jekyll build \
+            --config "_config.yml,$RUNNER_TEMP/pages.yml" \
+            --destination "_site$BASE_PATH"
+
+      # 내부 링크, 이미지, 스크립트를 검사합니다. 실패하면 배포하지 않습니다.
+      - name: Test site
+        run: |
+          bundle exec htmlproofer _site \
+            --disable-external \
+            --ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "_site${{ steps.pages.outputs.base_path }}"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write # Pages에 배포
+      id-token: write # 배포 출처 확인
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,14 +1,10 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Dilated Convolution"
-categories: ["concept-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 개념 정리]
+tags: [CNN, convolution]
+permalink: "/concept-summary/Dilated_Convolution/" # 이전 블로그 주소 유지
+math: true
 ---
-
-{% assign posts = site.docs.concept-summary %}
 
 Dilated Convolution은 확장 Convolution으로 불린다.
 

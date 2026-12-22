@@ -1,14 +1,9 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Robust_Speech_Recognition_via_Large-Scale_Weak_Supervision(Whisper)"
-categories: ["paper-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 논문 정리]
+tags: [speech recognition, whisper]
+permalink: "/paper-summary/Robust_Speech_Recognition_via_Large-Scale_Weak_Supervision(Whisper)/" # 이전 블로그 주소 유지
 ---
-
-{% assign posts = site.docs.paper-summary %}
 
 Robust_Speech_Recognition_via_Large-Scale_Weak_Supervision(Whisper) 논문은 OpenAI에서 작성한 ICML'23에 출판된 논문으로 STT(Speech-To-Text)관련 모델 Whisper를 제시한다.
 

@@ -1,14 +1,10 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Contextual Knowledge Learning For Dialogue Generation"
-categories: ["paper-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 논문 정리]
+tags: [dialogue generation]
+permalink: "/paper-summary/Contextual-Knowledge-Learning-For-Dialogue-Generation/" # 이전 블로그 주소 유지
+math: true
 ---
-
-{% assign posts = site.docs.paper-summary %}
 
 Contextual Knowledge Learning For Dialogue Generation 논문은 ACL 2023에 submit된 dialogue generation관련 논문이다.
 

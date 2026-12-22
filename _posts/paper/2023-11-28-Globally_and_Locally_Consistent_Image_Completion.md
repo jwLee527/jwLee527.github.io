@@ -1,14 +1,10 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Globally and Locally Consistent Image Completion paper review"
-categories: ["paper-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 논문 정리]
+tags: [image inpainting, GAN]
+permalink: "/paper-summary/Globally_and_Locally_Consistent_Image_Completion/" # 이전 블로그 주소 유지
+math: true
 ---
-
-{% assign posts = site.docs.paper-summary %}
 
 Globally and Locally Consistent Image Completion 논문은 2017년도에 나온 image inpainting task관련 논문이다.
 

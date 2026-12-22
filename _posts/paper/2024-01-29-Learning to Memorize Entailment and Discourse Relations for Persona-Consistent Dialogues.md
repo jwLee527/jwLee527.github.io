@@ -1,14 +1,10 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Learning to Memorize Entailment and Discourse Relations for Persona-Consistent Dialogues"
-categories: ["paper-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 논문 정리]
+tags: [dialogue generation]
+permalink: "/paper-summary/Learning-to-Memorize-Entailment-and-Discourse-Relations-for-Persona-Consistent-Dialogues/" # 이전 블로그 주소 유지
+math: true
 ---
-
-{% assign posts = site.docs.paper-summary %}
 
 Learning to Memorize Entailment and Discourse Relations for Persona-Consistent Dialogues 논문은 AAAI2023에 submit된 dialogue generation관련 논문이다.   
 

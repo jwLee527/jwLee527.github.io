@@ -1,14 +1,10 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Context Encoder paper review"
-categories: ["paper-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 논문 정리]
+tags: [image inpainting, GAN]
+permalink: "/paper-summary/Context_Encoder/" # 이전 블로그 주소 유지
+math: true
 ---
-
-{% assign posts = site.docs.paper-summary %}
 
 우선 Context Encoder는 2016년도에 발간된 image inpainting task에 관련한 논문이다.   
 

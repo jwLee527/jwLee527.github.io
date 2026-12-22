@@ -1,14 +1,9 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Ubuntu에서 GPU 사용량 확인 및 메모리 공간 확보"
-categories: ["others-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 이것저것]
+tags: [ubuntu, GPU]
+permalink: "/others-summary/kill_memory/" # 이전 블로그 주소 유지
 ---
-
-{% assign posts = site.docs.others-summary %}
 
 최근 모델을 학습하는데 계속되는 오류 속에 무엇이 문제인지 확인하려고 디버깅을 하는 도중 GPU 메모리 문제에 직면했다...   
 그래서 이런 경우 어떻게 해결해야 하는지 확인해보았고 이런 경우가 나중에도 자주 반복될까 싶어 미리 정리를 해두어야 겠다고 생각해 끄적거려본다.

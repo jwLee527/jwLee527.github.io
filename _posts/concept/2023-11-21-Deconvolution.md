@@ -1,14 +1,9 @@
 ---
-layout: single # 페이지에 single 레이아웃 적용 -> 이 값은 default로 적용해서 안적어도 되긴함
 title: "Deconvlution(Transpose Convolution)"
-categories: ["concept-summary"]
-tags: ["minimal-mistakes", "post"]
-
-sidebar:
-    nav: "docs"
+categories: [기술, 개념 정리]
+tags: [CNN, convolution]
+permalink: "/concept-summary/Deconvolution/" # 이전 블로그 주소 유지
 ---
-
-{% assign posts = site.docs.concept-summary %}
 
 <span style="font-size:60%">우선 이 post는 image inpainting task에 대해 공부하다 적게된 post로 image inpainting에 대한 관점으로 작성되었다는 것을 알립니다.</span>
 --------
