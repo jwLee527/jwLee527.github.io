@@ -1,7 +1,7 @@
 ---
 title: "Contextual Knowledge Learning For Dialogue Generation"
-categories: [기술, 논문 정리]
-tags: [dialogue generation]
+description: "문맥과 지식의 가중치를 함께 배우는 대화 생성 모델"
+tags: [대화 생성]
 permalink: "/paper-summary/Contextual-Knowledge-Learning-For-Dialogue-Generation/" # 이전 블로그 주소 유지
 math: true
 ---

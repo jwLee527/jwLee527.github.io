@@ -1,0 +1,8 @@
+# 홈 화면 아래의 "순서대로 읽기"입니다. posts 에는 글 주소를 읽는 순서대로 적습니다.
+
+- name: 이미지 복원
+  posts:
+    - /concept-summary/Deconvolution/
+    - /paper-summary/Context_Encoder/
+    - /concept-summary/Dilated_Convolution/
+    - /paper-summary/Globally_and_Locally_Consistent_Image_Completion/

@@ -1,7 +1,7 @@
 ---
 title: "Learning to Memorize Entailment and Discourse Relations for Persona-Consistent Dialogues"
-categories: [기술, 논문 정리]
-tags: [dialogue generation]
+description: "페르소나가 흔들리지 않는 대화를 만드는 두 가지 메모리"
+tags: [대화 생성]
 permalink: "/paper-summary/Learning-to-Memorize-Entailment-and-Discourse-Relations-for-Persona-Consistent-Dialogues/" # 이전 블로그 주소 유지
 math: true
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Robust_Speech_Recognition_via_Large-Scale_Weak_Supervision(Whisper)"
-categories: [기술, 논문 정리]
-tags: [speech recognition, whisper]
+title: "Whisper: Robust Speech Recognition via Large-Scale Weak Supervision"
+description: "대규모 약지도 학습으로 만든 OpenAI의 음성 인식 모델"
+tags: [음성 인식]
 permalink: "/paper-summary/Robust_Speech_Recognition_via_Large-Scale_Weak_Supervision(Whisper)/" # 이전 블로그 주소 유지
 ---
 

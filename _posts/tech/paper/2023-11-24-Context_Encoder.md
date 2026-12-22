@@ -1,7 +1,7 @@
 ---
 title: "Context Encoder paper review"
-categories: [기술, 논문 정리]
-tags: [image inpainting, GAN]
+description: "넓은 빈칸을 주변 문맥으로 채우는 이미지 복원 모델"
+tags: [이미지 복원]
 permalink: "/paper-summary/Context_Encoder/" # 이전 블로그 주소 유지
 math: true
 ---

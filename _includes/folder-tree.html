@@ -1,0 +1,12 @@
+<ul>
+  {%- for node in include.nodes -%}
+    <li>
+      <a href="{{ '/' | relative_url }}#{{ node.id }}" data-folder="{{ node.id }}" class="{% if page.folder == node.id %}active{% endif %}{% if node.count == 0 %} empty{% endif %}">
+        <span class="fd-icon"></span><span>{{ node.name }}</span><small>{{ node.count }}</small>
+      </a>
+      {%- if node.children.size > 0 -%}
+        {%- include folder-tree.html nodes=node.children -%}
+      {%- endif -%}
+    </li>
+  {%- endfor -%}
+</ul>

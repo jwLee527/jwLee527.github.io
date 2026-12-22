@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+<div id="folder-home">
+  <section class="fh-hero">
+    <h1>어떤 글을 찾으세요?</h1>
+    <div class="fh-search" role="search">
+      <input id="fh-q" type="search" autocomplete="off" aria-label="글 검색" placeholder="제목, 주제, 본문으로 찾기">
+      <button id="fh-clear" type="button" hidden>지우기</button>
+    </div>
+    <div id="fh-topics" class="fh-topics"></div>
+  </section>
+  <div id="fh-view" aria-live="polite">
+    <!-- 스크립트가 꺼져 있어도 글을 찾을 수 있도록 전체 목록을 넣어 둡니다. -->
+    {% include folder-index.html nodes=site.data.folder_tree %}
+  </div>
+</div>
+
+<script id="fh-data" type="application/json">
+  {
+    "folders": {{ site.data.folder_tree | jsonify | replace: '<', '\\u003c' }},
+    "series": {{ site.data.series | default: site.data.none | jsonify | replace: '<', '\\u003c' }},
+    "search": {{ '/assets/js/data/search.json' | relative_url | jsonify }},
+    "base": {{ site.baseurl | default: '' | jsonify }},
+    "posts": [
+      {% assign shown = site.posts | where_exp: 'p', 'p.hidden != true' %}
+      {% for post in shown %}
+        {% capture summary %}{% include post-summary.html %}{% endcapture %}
+        {
+          "title": {{ post.title | jsonify | replace: '<', '\\u003c' }},
+          "url": {{ post.url | relative_url | jsonify }},
+          "date": {{ post.date | date: '%Y.%m.%d' | jsonify }},
+          "folder": {{ post.folder | jsonify }},
+          "lecture": {{ post.lecture | jsonify }},
+          "tags": {{ post.tags | jsonify | replace: '<', '\\u003c' }},
+          "summary": {{ summary | strip | jsonify | replace: '<', '\\u003c' }}
+        }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+</script>
+<script defer src="{{ '/assets/js/folder-home.js' | relative_url }}"></script>

@@ -1,7 +1,7 @@
 ---
 title: "첫번째 게시글"
-categories: [기술, 블로그]
-tags: [blog]
+description: "블로그의 첫 글"
+tags: [블로그]
 permalink: "/blog/first_post/" # 이전 블로그 주소 유지
 ---
 

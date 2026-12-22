@@ -1,0 +1,16 @@
+{%- for node in include.nodes -%}
+  <section id="{{ node.id }}">
+    <h2>{{ node.name }}</h2>
+    {%- assign here = site.posts | where: 'folder', node.id -%}
+    {%- if here.size > 0 -%}
+      <ul>
+        {%- for post in here -%}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+    {%- if node.children.size > 0 -%}
+      {%- include folder-index.html nodes=node.children -%}
+    {%- endif -%}
+  </section>
+{%- endfor -%}

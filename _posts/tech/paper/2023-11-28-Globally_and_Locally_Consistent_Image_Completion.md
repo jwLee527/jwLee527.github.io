@@ -1,7 +1,7 @@
 ---
 title: "Globally and Locally Consistent Image Completion paper review"
-categories: [기술, 논문 정리]
-tags: [image inpainting, GAN]
+description: "전체와 부분을 각각 판별해 빈 곳을 자연스럽게 채우는 모델"
+tags: [이미지 복원]
 permalink: "/paper-summary/Globally_and_Locally_Consistent_Image_Completion/" # 이전 블로그 주소 유지
 math: true
 ---

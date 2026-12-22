@@ -1,7 +1,7 @@
 ---
-title: "Deconvlution(Transpose Convolution)"
-categories: [기술, 개념 정리]
-tags: [CNN, convolution]
+title: "Deconvolution(Transpose Convolution)"
+description: "줄어든 feature map을 다시 키우는 계산을 그림으로 풀이"
+tags: [CNN, 이미지 복원]
 permalink: "/concept-summary/Deconvolution/" # 이전 블로그 주소 유지
 ---
 

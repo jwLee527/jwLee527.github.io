@@ -1,7 +1,7 @@
 ---
 title: "Dilated Convolution"
-categories: [기술, 개념 정리]
-tags: [CNN, convolution]
+description: "같은 연산으로 더 넓은 영역을 보는 convolution"
+tags: [CNN, 이미지 복원]
 permalink: "/concept-summary/Dilated_Convolution/" # 이전 블로그 주소 유지
 math: true
 ---

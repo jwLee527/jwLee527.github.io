@@ -1,7 +1,7 @@
 ---
 title: "Ubuntu에서 GPU 사용량 확인 및 메모리 공간 확보"
-categories: [기술, 이것저것]
-tags: [ubuntu, GPU]
+description: "nvidia-smi로 사용량을 보고 필요 없는 프로세스를 정리하는 방법"
+tags: [Ubuntu, GPU]
 permalink: "/others-summary/kill_memory/" # 이전 블로그 주소 유지
 ---
 
